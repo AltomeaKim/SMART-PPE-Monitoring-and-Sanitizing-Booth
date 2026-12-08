@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=PPE Booth Kiosk
+Comment=Automated PPE Monitoring and Sanitizing Booth
+Exec=/home/capstonebooth/capstone_booth_app/start_booth.sh
+Terminal=false
+X-GNOME-Autostart-enabled=true
